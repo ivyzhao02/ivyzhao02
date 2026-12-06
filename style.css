@@ -741,6 +741,15 @@ h1 {
   font-weight: 600;
 }
 
+.role-context {
+  color: var(--muted);
+}
+
+.role-phase {
+  margin: 24px 0 10px;
+  font-size: 1.35rem;
+}
+
 .role-body ul {
   margin: 0;
   padding: 0;
